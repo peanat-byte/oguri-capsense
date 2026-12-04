@@ -399,7 +399,7 @@ spiceprefix=X
 }
 C {symbols/nfet_03v3.sym} 520 -490 0 0 {name=M13
 L=2.0u
-W=4.0u
+W=3.5u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -413,7 +413,7 @@ spiceprefix=X
 }
 C {symbols/pfet_03v3.sym} 720 -680 0 0 {name=M10
 L=2.0u
-W=18.0u
+W=16.0u
 nf=4
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"

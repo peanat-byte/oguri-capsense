@@ -35,8 +35,12 @@ C {gnd.sym} 390 -250 0 0 {name=l2 lab=0}
 C {gnd.sym} 40 -60 0 0 {name=l4 lab=0}
 C {code_shown.sym} 600 -570 0 0 {name=s1 only_toplevel=false value=".include /foss/pdks/gf180mcuD/libs.tech/ngspice/design.ngspice
 .lib /foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+*.lib /foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice ss
+*.lib /foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice ff
 .lib /foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
 .control
+*set temp = 100
+*set temp = -10
 save all
 op
 print v(out) v(inn)
