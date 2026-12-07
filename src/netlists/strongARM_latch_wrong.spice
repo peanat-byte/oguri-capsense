@@ -1,0 +1,15 @@
+** sch_path: /foss/designs/oguri-capsense/src/strongARM_latch.sch
+.subckt strongARM_latch vdd clk outy outx in2 in1 vss
+*.PININFO vdd:B vss:B clk:I outx:O in1:I in2:I outy:O
+XMa net3 clk vdd vdd pfet_03v3 L=0.28u W=1.0u nf=1
+XM4 outy outx net2 vss nfet_03v3 L=0.28u W=1.0u nf=1
+XMb outx clk vdd vdd pfet_03v3 L=0.28u W=1.0u nf=1
+XM5 outx outy vdd vdd pfet_03v3 L=0.28u W=2.0u nf=1
+XM6 outy outx vdd vdd pfet_03v3 L=0.28u W=2.0u nf=1
+XMc outy clk vdd vdd pfet_03v3 L=0.28u W=1.0u nf=1
+XMd net2 clk vdd vdd pfet_03v3 L=0.28u W=1.0u nf=1
+XM3 outx outy net3 vss nfet_03v3 L=0.28u W=1.0u nf=1
+XM1 net3 in1 net1 vss nfet_03v3 L=0.28u W=2.0u nf=1
+XM2 net2 in2 net1 vss nfet_03v3 L=0.28u W=2.0u nf=1
+XM7 net1 clk vss vss nfet_03v3 L=0.28u W=2.0u nf=1
+.ends

@@ -1,0 +1,32 @@
+* NGSPICE file created from strongARM_latch.ext - technology: gf180mcuD
+
+.subckt nfet_03v3_XG6WU5 a_28_n224# a_n36_196# a_n254_n362# a_n116_n215#
+X0 a_28_n224# a_n36_196# a_n116_n215# a_n254_n362# nfet_03v3 ad=0.87415p pd=4.88u as=0.87415p ps=4.88u w=2u l=0.28u
+.ends
+
+.subckt nfet_03v3_BN6EHR a_n36_96# a_n116_n102# a_28_n124# a_n254_n262#
+X0 a_28_n124# a_n36_96# a_n116_n102# a_n254_n262# nfet_03v3 ad=0.4257p pd=2.88u as=0.4257p ps=2.88u w=1u l=0.28u
+.ends
+
+.subckt pfet_03v3_3FKALQ a_n36_n268# a_28_n176# w_n278_n386# a_n116_n148#
+X0 a_28_n176# a_n36_n268# a_n116_n148# w_n278_n386# pfet_03v3 ad=0.8618p pd=4.88u as=0.8618p ps=4.88u w=2u l=0.28u
+.ends
+
+.subckt pfet_03v3_29U82H a_28_n76# a_n36_n168# w_n278_n286# a_n116_n54#
+X0 a_28_n76# a_n36_n168# a_n116_n54# w_n278_n286# pfet_03v3 ad=0.4257p pd=2.88u as=0.4257p ps=2.88u w=1u l=0.28u
+.ends
+
+.subckt strongARM_latch vdd clk outy outx in2 in1 vss
+XM1 m1_2430_n1350# in1 vss m1_1270_430# nfet_03v3_XG6WU5
+XM2 m1_2430_n1350# in2 vss m1_1710_430# nfet_03v3_XG6WU5
+XM4 outx m1_1710_430# outy vss nfet_03v3_BN6EHR
+XM3 outy m1_1270_430# outx vss nfet_03v3_BN6EHR
+XM5 outy outx vdd vdd pfet_03v3_3FKALQ
+XM6 outx outy vdd vdd pfet_03v3_3FKALQ
+XM7 m1_2430_n1350# clk vss vss nfet_03v3_XG6WU5
+XMa m1_1270_430# clk vdd vdd pfet_03v3_29U82H
+XMb outx clk vdd vdd pfet_03v3_29U82H
+XMc outy clk vdd vdd pfet_03v3_29U82H
+XMd m1_1710_430# clk vdd vdd pfet_03v3_29U82H
+.ends
+

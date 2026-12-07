@@ -9,12 +9,13 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+(TBD) Sensor capacitance and reference capacitance are switched onto an integrator. The output is a sigma-delta style signal that is proportional to the ratio of C_sensor to C_reference.
 
 ## How to test
 
-Explain how to use your project
+Requires digital input signals for switches.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+- Electrode connected to analog input
+- Reference capacitor (TBD)

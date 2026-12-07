@@ -1,0 +1,63 @@
+
+Circuit 1 cell nfet_03v3 and Circuit 2 cell nfet_03v3 are black boxes.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_03v3                       |Circuit 2: nfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_03v3 and nfet_03v3 are equivalent.
+
+Circuit 1 cell pfet_03v3 and Circuit 2 cell pfet_03v3 are black boxes.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_03v3                       |Circuit 2: pfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_03v3 and pfet_03v3 are equivalent.
+Flattening unmatched subcell nfet_03v3_XG6WU5 in circuit strongARM_latch (0)(3 instances)
+Flattening unmatched subcell nfet_03v3_BN6EHR in circuit strongARM_latch (0)(2 instances)
+Flattening unmatched subcell pfet_03v3_3FKALQ in circuit strongARM_latch (0)(2 instances)
+Flattening unmatched subcell pfet_03v3_29U82H in circuit strongARM_latch (0)(4 instances)
+
+Subcircuit summary:
+Circuit 1: strongARM_latch                 |Circuit 2: strongARM_latch                 
+-------------------------------------------|-------------------------------------------
+nfet_03v3 (5)                              |nfet_03v3 (5)                              
+pfet_03v3 (6)                              |pfet_03v3 (6)                              
+Number of devices: 11                      |Number of devices: 11                      
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: strongARM_latch                 |Circuit 2: strongARM_latch                 
+-------------------------------------------|-------------------------------------------
+vdd                                        |vdd                                        
+clk                                        |clk                                        
+outy                                       |outy                                       
+outx                                       |outx                                       
+vss                                        |vss                                        
+in1                                        |in1                                        
+in2                                        |in2                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes strongARM_latch and strongARM_latch are equivalent.
+
+Final result: Circuits match uniquely.
+.
