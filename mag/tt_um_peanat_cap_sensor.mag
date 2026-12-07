@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 5
-timestamp 1796618254
+timestamp 1796621586
 << metal4 >>
 rect 1469 32436 1499 32536
 rect 2197 32436 2227 32536
@@ -57,6 +57,10 @@ rect 17686 0 17986 100
 rect 22054 0 22354 100
 rect 26422 0 26722 100
 rect 30790 0 31090 100
+use strongARM_latch_flat  strongARM_latch_flat_0 oguri-capsense/mag/strongARM_latch
+timestamp 1796619073
+transform 1 0 27150 0 1 2110
+box 395 -860 2500 540
 << labels >>
 flabel metal4 s 31317 32436 31347 32536 0 FreeSans 224 90 0 0 clk
 port 0 nsew signal input
