@@ -1,32 +1,32 @@
 * NGSPICE file created from strongARM_latch.ext - technology: gf180mcuD
 
-.subckt nfet_03v3_XG6WU5 a_28_n224# a_n36_196# a_n254_n362# a_n116_n215#
-X0 a_28_n224# a_n36_196# a_n116_n215# a_n254_n362# nfet_03v3 ad=0.87415p pd=4.88u as=0.87415p ps=4.88u w=2u l=0.28u
+.subckt nfet_03v3_7TUG8T a_n36_n292# a_n254_n386# a_n116_n181# a_28_n200#
+X0 a_28_n200# a_n36_n292# a_n116_n181# a_n254_n386# nfet_03v3 ad=0.86765p pd=4.88u as=0.86765p ps=4.88u w=2u l=0.28u
 .ends
 
-.subckt nfet_03v3_BN6EHR a_n36_96# a_n116_n102# a_28_n124# a_n254_n262#
-X0 a_28_n124# a_n36_96# a_n116_n102# a_n254_n262# nfet_03v3 ad=0.4257p pd=2.88u as=0.4257p ps=2.88u w=1u l=0.28u
+.subckt nfet_03v3_35YTUB a_n116_n91# a_n254_n286# a_28_n100# a_n36_n192#
+X0 a_28_n100# a_n36_n192# a_n116_n91# a_n254_n286# nfet_03v3 ad=0.43415p pd=2.88u as=0.43415p ps=2.88u w=1u l=0.28u
 .ends
 
-.subckt pfet_03v3_3FKALQ a_n36_n268# a_28_n176# w_n278_n386# a_n116_n148#
-X0 a_28_n176# a_n36_n268# a_n116_n148# w_n278_n386# pfet_03v3 ad=0.8618p pd=4.88u as=0.8618p ps=4.88u w=2u l=0.28u
+.subckt pfet_03v3_KKEFNM w_n278_n410# a_n36_n292# a_n116_n181# a_28_n200#
+X0 a_28_n200# a_n36_n292# a_n116_n181# w_n278_n410# pfet_03v3 ad=0.86765p pd=4.88u as=0.86765p ps=4.88u w=2u l=0.28u
 .ends
 
-.subckt pfet_03v3_29U82H a_28_n76# a_n36_n168# w_n278_n286# a_n116_n54#
-X0 a_28_n76# a_n36_n168# a_n116_n54# w_n278_n286# pfet_03v3 ad=0.4257p pd=2.88u as=0.4257p ps=2.88u w=1u l=0.28u
+.subckt pfet_03v3_9PMB6N a_n116_n91# a_28_n100# w_n278_n310# a_n36_n192#
+X0 a_28_n100# a_n36_n192# a_n116_n91# w_n278_n310# pfet_03v3 ad=0.43415p pd=2.88u as=0.43415p ps=2.88u w=1u l=0.28u
 .ends
 
 .subckt strongARM_latch vdd clk outy outx in2 in1 vss
-XM1 m1_2430_n1350# in1 vss m1_1270_430# nfet_03v3_XG6WU5
-XM2 m1_2430_n1350# in2 vss m1_1710_430# nfet_03v3_XG6WU5
-XM4 outx m1_1710_430# outy vss nfet_03v3_BN6EHR
-XM3 outy m1_1270_430# outx vss nfet_03v3_BN6EHR
-XM5 outy outx vdd vdd pfet_03v3_3FKALQ
-XM6 outx outy vdd vdd pfet_03v3_3FKALQ
-XM7 m1_2430_n1350# clk vss vss nfet_03v3_XG6WU5
-XMa m1_1270_430# clk vdd vdd pfet_03v3_29U82H
-XMb outx clk vdd vdd pfet_03v3_29U82H
-XMc outy clk vdd vdd pfet_03v3_29U82H
-XMd m1_1710_430# clk vdd vdd pfet_03v3_29U82H
+XXM1 in1 vss m1_1780_n1440# m1_1400_n940# nfet_03v3_7TUG8T
+XXM2 in2 vss m1_1780_n1440# m1_1800_n230# nfet_03v3_7TUG8T
+XXM3 m1_1400_n940# vss outx outy nfet_03v3_35YTUB
+XXM4 outy vss m1_1800_n230# outx nfet_03v3_35YTUB
+XXM5 vdd outy vdd outx pfet_03v3_KKEFNM
+XXM6 vdd outx outy vdd pfet_03v3_KKEFNM
+XXM7 clk vss vss m1_1780_n1440# nfet_03v3_7TUG8T
+XXMa vdd m1_1400_n940# vdd clk pfet_03v3_9PMB6N
+XXMb vdd outx vdd clk pfet_03v3_9PMB6N
+XXMc vdd outy vdd clk pfet_03v3_9PMB6N
+XXMd vdd m1_1800_n230# vdd clk pfet_03v3_9PMB6N
 .ends
 

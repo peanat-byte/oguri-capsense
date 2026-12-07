@@ -34,6 +34,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN ua[0]
     DIRECTION INOUT ;
     USE SIGNAL ;
+    ANTENNAGATEAREA 0.560000 ;
     PORT
       LAYER Metal4 ;
         RECT 307.900 0.000 310.900 1.000 ;
@@ -42,6 +43,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN ua[1]
     DIRECTION INOUT ;
     USE SIGNAL ;
+    ANTENNAGATEAREA 0.560000 ;
     PORT
       LAYER Metal4 ;
         RECT 264.220 0.000 267.220 1.000 ;
@@ -122,6 +124,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN ui_in[3]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNAGATEAREA 1.680000 ;
     PORT
       LAYER Metal4 ;
         RECT 276.770 324.360 277.070 325.360 ;
@@ -130,6 +133,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN ui_in[4]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 269.490 324.360 269.790 325.360 ;
@@ -138,6 +142,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN ui_in[5]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 262.210 324.360 262.510 325.360 ;
@@ -146,6 +151,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN ui_in[6]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 254.930 324.360 255.230 325.360 ;
@@ -154,6 +160,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN ui_in[7]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 247.650 324.360 247.950 325.360 ;
@@ -162,6 +169,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_in[0]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 240.370 324.360 240.670 325.360 ;
@@ -170,6 +178,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_in[1]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 233.090 324.360 233.390 325.360 ;
@@ -178,6 +187,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_in[2]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 225.810 324.360 226.110 325.360 ;
@@ -186,6 +196,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_in[3]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 218.530 324.360 218.830 325.360 ;
@@ -194,6 +205,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_in[4]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 211.250 324.360 211.550 325.360 ;
@@ -202,6 +214,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_in[5]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 203.970 324.360 204.270 325.360 ;
@@ -210,6 +223,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_in[6]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 196.690 324.360 196.990 325.360 ;
@@ -218,6 +232,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_in[7]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 189.410 324.360 189.710 325.360 ;
@@ -226,6 +241,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_oe[0]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 65.650 324.360 65.950 325.360 ;
@@ -234,6 +250,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_oe[1]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 58.370 324.360 58.670 325.360 ;
@@ -242,6 +259,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_oe[2]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 51.090 324.360 51.390 325.360 ;
@@ -250,6 +268,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_oe[3]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 43.810 324.360 44.110 325.360 ;
@@ -258,6 +277,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_oe[4]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 36.530 324.360 36.830 325.360 ;
@@ -266,6 +286,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_oe[5]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 29.250 324.360 29.550 325.360 ;
@@ -274,6 +295,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_oe[6]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 21.970 324.360 22.270 325.360 ;
@@ -282,6 +304,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_oe[7]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 14.690 324.360 14.990 325.360 ;
@@ -290,6 +313,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_out[0]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 123.890 324.360 124.190 325.360 ;
@@ -298,6 +322,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_out[1]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 116.610 324.360 116.910 325.360 ;
@@ -306,6 +331,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_out[2]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 109.330 324.360 109.630 325.360 ;
@@ -314,6 +340,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_out[3]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 102.050 324.360 102.350 325.360 ;
@@ -322,6 +349,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_out[4]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 94.770 324.360 95.070 325.360 ;
@@ -330,6 +358,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_out[5]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 87.490 324.360 87.790 325.360 ;
@@ -338,6 +367,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_out[6]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 80.210 324.360 80.510 325.360 ;
@@ -346,6 +376,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uio_out[7]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 72.930 324.360 73.230 325.360 ;
@@ -354,6 +385,8 @@ MACRO tt_um_peanat_cap_sensor
   PIN uo_out[0]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNAGATEAREA 0.840000 ;
+    ANTENNADIFFAREA 1.735950 ;
     PORT
       LAYER Metal4 ;
         RECT 182.130 324.360 182.430 325.360 ;
@@ -362,6 +395,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uo_out[1]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 174.850 324.360 175.150 325.360 ;
@@ -370,6 +404,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uo_out[2]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 167.570 324.360 167.870 325.360 ;
@@ -378,6 +413,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uo_out[3]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 160.290 324.360 160.590 325.360 ;
@@ -386,6 +422,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uo_out[4]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 153.010 324.360 153.310 325.360 ;
@@ -394,6 +431,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uo_out[5]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 145.730 324.360 146.030 325.360 ;
@@ -402,6 +440,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uo_out[6]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 138.450 324.360 138.750 325.360 ;
@@ -410,6 +449,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN uo_out[7]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 131.170 324.360 131.470 325.360 ;
@@ -441,16 +481,70 @@ MACRO tt_um_peanat_cap_sensor
   END VAPWR
   OBS
       LAYER Nwell ;
-        RECT 277.530 10.700 297.230 23.710 ;
+        RECT 276.700 18.100 295.360 27.700 ;
       LAYER Metal1 ;
-        RECT 277.450 10.150 298.450 23.065 ;
+        RECT 4.000 1.200 309.800 324.800 ;
       LAYER Metal2 ;
-        RECT 278.750 10.500 298.350 18.850 ;
+        RECT 4.000 1.200 309.800 324.800 ;
       LAYER Metal3 ;
-        RECT 278.850 11.850 295.650 18.850 ;
+        RECT 4.450 1.200 309.800 324.800 ;
       LAYER Metal4 ;
-        RECT 265.000 1.300 310.000 2.000 ;
+        RECT 4.500 324.060 14.390 324.800 ;
+        RECT 15.290 324.060 21.670 324.800 ;
+        RECT 22.570 324.060 28.950 324.800 ;
+        RECT 29.850 324.060 36.230 324.800 ;
+        RECT 37.130 324.060 43.510 324.800 ;
+        RECT 44.410 324.060 50.790 324.800 ;
+        RECT 51.690 324.060 58.070 324.800 ;
+        RECT 58.970 324.060 65.350 324.800 ;
+        RECT 66.250 324.060 72.630 324.800 ;
+        RECT 73.530 324.060 79.910 324.800 ;
+        RECT 80.810 324.060 87.190 324.800 ;
+        RECT 88.090 324.060 94.470 324.800 ;
+        RECT 95.370 324.060 101.750 324.800 ;
+        RECT 102.650 324.060 109.030 324.800 ;
+        RECT 109.930 324.060 116.310 324.800 ;
+        RECT 117.210 324.060 123.590 324.800 ;
+        RECT 124.490 324.060 130.870 324.800 ;
+        RECT 131.770 324.060 138.150 324.800 ;
+        RECT 139.050 324.060 145.430 324.800 ;
+        RECT 146.330 324.060 152.710 324.800 ;
+        RECT 153.610 324.060 159.990 324.800 ;
+        RECT 160.890 324.060 167.270 324.800 ;
+        RECT 168.170 324.060 174.550 324.800 ;
+        RECT 175.450 324.060 181.830 324.800 ;
+        RECT 182.730 324.060 189.110 324.800 ;
+        RECT 190.010 324.060 196.390 324.800 ;
+        RECT 197.290 324.060 203.670 324.800 ;
+        RECT 204.570 324.060 210.950 324.800 ;
+        RECT 211.850 324.060 218.230 324.800 ;
+        RECT 219.130 324.060 225.510 324.800 ;
+        RECT 226.410 324.060 232.790 324.800 ;
+        RECT 233.690 324.060 240.070 324.800 ;
+        RECT 240.970 324.060 247.350 324.800 ;
+        RECT 248.250 324.060 254.630 324.800 ;
+        RECT 255.530 324.060 261.910 324.800 ;
+        RECT 262.810 324.060 269.190 324.800 ;
+        RECT 270.090 324.060 276.470 324.800 ;
+        RECT 277.370 324.060 283.750 324.800 ;
+        RECT 284.650 324.060 291.030 324.800 ;
+        RECT 291.930 324.060 298.310 324.800 ;
+        RECT 299.210 324.060 305.590 324.800 ;
+        RECT 306.490 324.060 312.870 324.800 ;
+        RECT 313.770 324.060 320.150 324.800 ;
+        RECT 321.050 324.060 321.500 324.800 ;
+        RECT 4.500 320.660 321.500 324.060 ;
+        RECT 6.300 4.700 6.700 320.660 ;
+        RECT 9.300 4.700 321.500 320.660 ;
+        RECT 4.500 1.300 321.500 4.700 ;
+        RECT 5.440 1.000 45.520 1.300 ;
+        RECT 49.120 1.000 89.200 1.300 ;
+        RECT 92.800 1.000 132.880 1.300 ;
+        RECT 136.480 1.000 176.560 1.300 ;
+        RECT 180.160 1.000 220.240 1.300 ;
+        RECT 223.840 1.000 263.920 1.300 ;
         RECT 267.520 1.000 307.600 1.300 ;
+        RECT 311.200 1.000 321.500 1.300 ;
   END
 END tt_um_peanat_cap_sensor
 END LIBRARY
