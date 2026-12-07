@@ -9,7 +9,9 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-(TBD) Sensor capacitance and reference capacitance are switched onto an integrator. The output is a sigma-delta style signal that is proportional to the ratio of C_sensor to C_reference.
+Origianl idea... Sensor capacitance and reference capacitance are switched onto an integrator. The output is a sigma-delta style signal that is proportional to the ratio of C_sensor to C_reference.
+
+Only a strongARM latch is implemented currently.
 
 ## How to test
 
@@ -17,5 +19,7 @@ Requires digital input signals for switches.
 
 ## External hardware
 
+Origianl idea...
 - Electrode connected to analog input
-- Reference capacitor (TBD)
+
+For now, you can input 2 analog signals and clock on digital input.

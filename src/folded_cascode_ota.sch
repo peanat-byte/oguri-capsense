@@ -331,9 +331,9 @@ spiceprefix=X
 }
 C {symbols/pfet_03v3.sym} 1490 -1020 0 1 {name=M2a
 L=2.0u
-W=11.85u
-nf=2
-m=22
+W=23.7u
+nf=4
+m=11
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
 pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
 as="'int((nf+2)/2) * W/nf * 0.18u'"

@@ -100,6 +100,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN ui_in[0]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 298.610 324.360 298.910 325.360 ;
@@ -108,6 +109,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN ui_in[1]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 291.330 324.360 291.630 325.360 ;
@@ -116,6 +118,7 @@ MACRO tt_um_peanat_cap_sensor
   PIN ui_in[2]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNADIFFAREA 17.456450 ;
     PORT
       LAYER Metal4 ;
         RECT 284.050 324.360 284.350 325.360 ;
